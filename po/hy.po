@@ -3,208 +3,203 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 23:10+0000\n"
-"PO-Revision-Date: 2015-05-23 21:47+0000\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-11-28 15:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
+"power/hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2016-11-07 06:48+0000\n"
-"X-Generator: Launchpad (build 18246)\n"
 
 #: src/Indicator.vala:196
 #, c-format
 msgid "%s: %s"
-msgstr ""
+msgstr "%s՝ %s"
 
 #: src/Indicator.vala:197
 msgid "Middle-click to hide percentage"
-msgstr ""
+msgstr "Տոկոսը թաքցնելու համար սեղմեք մկնիկի միջին կոճակով"
 
 #: src/Indicator.vala:197
 msgid "Middle-click to show percentage"
-msgstr ""
+msgstr "Տոկոսը ցուցադրելու համար սեղմեք մկնիկի միջին կոճակով"
 
 #: src/Indicator.vala:205
 #, c-format
 msgid "Screen brightness: %i"
-msgstr ""
+msgstr "Էկրանի պայծառությունը՝ %i"
 
 #: src/Indicator.vala:206
 msgid "Scroll to change screen brightness"
-msgstr ""
+msgstr "Ոլորեք՝ էկրանի պայծառությունը փոխելու համար"
 
 #: src/Services/Device.vala:65
 msgid "Battery"
-msgstr ""
+msgstr "Մարտկոց"
 
 #: src/Services/Device.vala:67
 msgid "UPS"
-msgstr ""
+msgstr "UPS"
 
 #: src/Services/Device.vala:69
 msgid "Display"
-msgstr ""
+msgstr "Էկրան"
 
 #: src/Services/Device.vala:71
 msgid "Mouse"
-msgstr ""
+msgstr "Մկնիկ"
 
 #: src/Services/Device.vala:73
 msgid "Keyboard"
-msgstr ""
+msgstr "Ստեղնաշար"
 
 #: src/Services/Device.vala:75
 msgid "PDA"
-msgstr ""
+msgstr "PDA"
 
 #: src/Services/Device.vala:77
 msgid "Phone"
-msgstr ""
+msgstr "Հեռախոս"
 
 #: src/Services/Device.vala:79
 msgid "Media Player"
-msgstr ""
+msgstr "Մեդիա նվագարկիչ"
 
 #: src/Services/Device.vala:81
 msgid "Tablet"
-msgstr ""
+msgstr "Պլանշետ"
 
 #: src/Services/Device.vala:83
 msgid "Computer"
-msgstr ""
+msgstr "Համակարգիչ"
 
 #: src/Services/Device.vala:85
 msgid "Controller"
-msgstr ""
+msgstr "Կառավարիչ"
 
 #: src/Services/Device.vala:87
 msgid "Pen"
-msgstr ""
+msgstr "Գրիչ"
 
 #: src/Services/Device.vala:89
 msgid "Plugged In"
-msgstr ""
+msgstr "Միացված է սնուցմանը"
 
 #: src/Services/Device.vala:325
 msgid "Unknown. Device may be locked."
-msgstr ""
+msgstr "Անհայտ է։ Սարքը կարող է կողպված լինել։"
 
 #. Coarse battery level can sometimes be unknown, percentage is more reliable
 #: src/Services/Device.vala:332
 msgctxt "battery-level"
 msgid "Critical"
-msgstr ""
+msgstr "Ծայրահեղ ցածր"
 
 #: src/Services/Device.vala:334
 msgctxt "battery-level"
 msgid "Low"
-msgstr ""
+msgstr "Ցածր"
 
 #: src/Services/Device.vala:336
 msgctxt "battery-level"
 msgid "Good"
-msgstr ""
+msgstr "Լավ"
 
 #: src/Services/Device.vala:338
 msgctxt "battery-level"
 msgid "High"
-msgstr ""
+msgstr "Բարձր"
 
 #: src/Services/Device.vala:340
 msgctxt "battery-level"
 msgid "Full"
-msgstr ""
+msgstr "Լրիվ"
 
 #: src/Services/Device.vala:345
 msgid "Fully charged"
-msgstr ""
+msgstr "Լրիվ լիցքավորված է"
 
 #: src/Services/Device.vala:350
 #, c-format
 msgid "%.0f%% charged"
-msgstr ""
+msgstr "Լիցքավորված է %.0f%%-ով"
 
 #: src/Services/Device.vala:353
 #, c-format
 msgid "%.0f%% remaining"
-msgstr ""
+msgstr "Մնացել է %.0f%%"
 
 #: src/Services/Device.vala:363
 #, c-format
 msgid "%lld hour until full"
 msgid_plural "%lld hours until full"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld ժամ մինչև լրիվ լիցքավորումը"
 
 #: src/Services/Device.vala:371
 #, c-format
 msgid "%lld minute until full"
 msgid_plural "%lld minutes until full"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld րոպե մինչև լրիվ լիցքավորումը"
 
 #: src/Services/Device.vala:378
 #, c-format
 msgid "%lld second until full"
 msgid_plural "%lld seconds until full"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld վայրկյան մինչև լրիվ լիցքավորումը"
 
 #: src/Services/Device.vala:389
 #, c-format
 msgid "%lld hour until empty"
 msgid_plural "%lld hours until empty"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld ժամ մինչև լիցքի սպառումը"
 
 #: src/Services/Device.vala:397
 #, c-format
 msgid "%lld minute until empty"
 msgid_plural "%lld minutes until empty"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld րոպե մինչև լիցքի սպառումը"
 
 #: src/Services/Device.vala:404
 #, c-format
 msgid "%lld second until empty"
 msgid_plural "%lld seconds until empty"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld վայրկյան մինչև լիցքի սպառումը"
 
 #: src/Widgets/DeviceRow.vala:109 src/Widgets/DeviceRow.vala:113
 msgid "Device"
-msgstr ""
+msgstr "Սարք"
 
 #. /Translators: This represents battery charge precentage with `%i` representing the number and `%%` representing the percent symbol
 #: src/Widgets/DisplayWidget.vala:34
 #, c-format
 msgid "%i%%"
-msgstr ""
+msgstr "%i%%"
 
 #: src/Widgets/PopoverWidget.vala:67
 msgid "Show Percentage"
-msgstr ""
+msgstr "Ցուցադրել տոկոսը"
 
 #: src/Widgets/PopoverWidget.vala:92
 msgid "Power Settings…"
-msgstr ""
+msgstr "Սնուցման կարգավորումներ…"
 
 #: src/Widgets/ScreenBrightnessRow.vala:38
 #, c-format
 msgid "%s (Primary)"
-msgstr ""
+msgstr "%s (հիմնական)"
 
 #: src/Widgets/PowerModeList.vala:67
 msgid "Power Saver"
-msgstr ""
+msgstr "Էներգախնայողություն"
 
 #: src/Widgets/PowerModeList.vala:68
 msgid "Balanced"
-msgstr ""
+msgstr "Հավասարակշռված"
 
 #: src/Widgets/PowerModeList.vala:69
 msgid "Performance"
-msgstr ""
+msgstr "Արագագործություն"
