@@ -3,16 +3,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 23:10+0000\n"
-"PO-Revision-Date: 2024-10-10 05:16+0000\n"
-"Last-Translator: Italo Felipe Capasso Ballesteros <edwood.grant@gmail.com>\n"
-"Language-Team: Spanish <https://l10n.elementary.io/projects/wingpanel/"
-"wingpanel-indicator-power/es/>\n"
+"PO-Revision-Date: 2026-12-13 13:04+0000\n"
+"Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
+"Language-Team: Spanish <https://l10n.elementaryos.org/projects/wingpanel/"
+"power/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-01-06 06:28+0000\n"
 
 #: src/Indicator.vala:196
@@ -197,7 +197,7 @@ msgstr "Configuración de energía…"
 #: src/Widgets/ScreenBrightnessRow.vala:38
 #, c-format
 msgid "%s (Primary)"
-msgstr ""
+msgstr "%s (Primario)"
 
 #: src/Widgets/PowerModeList.vala:67
 msgid "Power Saver"
