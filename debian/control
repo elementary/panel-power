@@ -19,7 +19,7 @@ Package: io.elementary.panel.power
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Recommends: gnome-power-manager
-Enhances: wingpanel
+Enhances: io.elementary.wingpanel
 Description: WingPanel Power Indicator
  View battery levels, adjust display brightness,
  and see apps using lots of power
