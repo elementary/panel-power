@@ -21,4 +21,5 @@ Depends: ${misc:Depends}, ${shlibs:Depends}
 Recommends: gnome-power-manager
 Enhances: wingpanel
 Description: WingPanel Power Indicator
- WingPanel Power Indicator
+ View battery levels, adjust display brightness,
+ and see apps using lots of power
