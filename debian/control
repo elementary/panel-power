@@ -13,7 +13,7 @@ Build-Depends: debhelper-compat (= 13),
                meson,
                valac (>= 0.28)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/wingpanel-indicator-power
+Homepage: https://github.com/elementary/panel-power
 
 Package: io.elementary.panel.power
 Architecture: any
