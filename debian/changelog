@@ -2,19 +2,19 @@ io.elementary.panel.power (8.0.2) noble; urgency=medium
 
   * Release 8.0.2 (#280)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 12 Feb 2025 17:11:07 +0000
+ -- elementary <builds@elementary.io>  Wed, 12 Feb 2025 17:11:07 +0000
 
 io.elementary.panel.power (8.0.1) noble; urgency=medium
 
   * Release 8.0.1 (#269)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 21 Oct 2024 17:31:22 +0000
+ -- elementary <builds@elementary.io>  Mon, 21 Oct 2024 17:31:22 +0000
 
 io.elementary.panel.power (8.0.0) noble; urgency=medium
 
   * Release 8.0.0 (#260)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 21 Aug 2024 19:50:14 +0000
+ -- elementary <builds@elementary.io>  Wed, 21 Aug 2024 19:50:14 +0000
 
 io.elementary.panel.power (6.2.1) jammy; urgency=medium
 
@@ -38,7 +38,7 @@ io.elementary.panel.power (6.2.0) bionic; urgency=medium
   * Hide brightness slider on desktop experience (#206)
   * New Horizontal scroll support (#204)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 20 Oct 2022 18:44:30 +0000
+ -- elementary <builds@elementary.io>  Thu, 20 Oct 2022 18:44:30 +0000
 
 io.elementary.panel.power (6.1.0) bionic; urgency=medium
 
@@ -54,7 +54,7 @@ io.elementary.panel.power (6.1.0) bionic; urgency=medium
   * Show percentage at or below 20% (#194)
   * Show charged (#196)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 23 Aug 2021 17:39:54 +0000
+ -- elementary <builds@elementary.io>  Mon, 23 Aug 2021 17:39:54 +0000
 
 io.elementary.panel.power (6.0.0) bionic; urgency=medium
 
@@ -84,7 +84,7 @@ io.elementary.panel.power (6.0.0) bionic; urgency=medium
   * Hide percentage in panel when indicator shows calculating (#146)
   * Fix terminal warnings (#147)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 14 Jul 2021 20:21:07 +0000
+ -- elementary <builds@elementary.io>  Wed, 14 Jul 2021 20:21:07 +0000
 
 io.elementary.panel.power (2.2.0) bionic; urgency=medium
 
